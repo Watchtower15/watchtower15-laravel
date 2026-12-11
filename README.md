@@ -8,7 +8,7 @@ makes goes through Laravel's own HTTP client, so `Http::fake()`, Telescope and P
 Laravel 12.69 or later, or 13. PHP `^8.3`.
 
 This repository is a read-only split of the WatchTower15 PHP SDK: pull requests are not accepted. Documentation:
-https://docs.watchtower15.com. Report a vulnerability to contact@watchtower15.com with the subject "Security".
+https://developer.watchtower15.com/sdks/php/laravel/. Report a vulnerability to contact@watchtower15.com with the subject "Security".
 
 **Support policy.** PHP 8.3 and later and Laravel 12 and 13, Semantic Versioning, all four packages released together: see the [support policy](https://github.com/watchtower15/watchtower15-php#support-policy).
 

@@ -3,7 +3,7 @@
     "description": "The WatchTower15 PHP SDK's Laravel integration.",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://docs.watchtower15.com",
+    "homepage": "https://developer.watchtower15.com/sdks/php/laravel/",
     "support": {
         "source": "https://github.com/watchtower15/watchtower15-laravel",
         "email": "contact@watchtower15.com"
